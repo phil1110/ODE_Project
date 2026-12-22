@@ -7,5 +7,14 @@
 - client - tcp client
 - ui - mainframe & 2d map panel
 
-### Wie kann es gestartet werden?
-WIP
+## Setup 
+
+### Dependencies
+- javafx
+- JDK 21 (azul zulu 21)
+
+### Start
+1. Starte `PokedexServer` (listens on port `4711`).
+2. Starte JavaFX client vom root Ordner:
+   ```bash
+   mvn clean javafx:run
